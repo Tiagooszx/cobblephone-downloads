@@ -4,6 +4,7 @@ Addon gratuito e não oficial que traz o Cobblemon para o Minecraft Bedrock (And
 
 - Site: https://cobblephone.com.br
 - Como jogar: https://cobblephone.com.br/wiki/
+- O que mudou em cada versão: https://cobblephone.com.br/atualizacoes/
 - Créditos e licenças: https://cobblephone.com.br/creditos/
 
 Baixe o arquivo `.mcaddon` na aba **Releases**. Este repositório guarda só os arquivos de download.
